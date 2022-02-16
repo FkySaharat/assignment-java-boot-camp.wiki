@@ -1,7 +1,7 @@
 ## Flow
 
 ```mermaid
-sequenceDiagram
+ sequenceDiagram
     participant client
     participant server
     client->>server: get products by name
